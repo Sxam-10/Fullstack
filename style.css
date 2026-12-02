@@ -1,7 +1,12 @@
 *{
-    background: #eaedee;
+    background: #ffffff;
     color: #060303;
 }
 *{
     font-family: 'Courier New', Courier, monospace;
 }  
+
+.body{
+    background: #ffffff;
+    color: #060303;
+}
