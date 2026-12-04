@@ -1,13 +1,8 @@
-*{
-    background: #ffffff;
-    color: #060303;
-}
-*{
-    font-family: 'Courier New', Courier, monospace;
-}  
+.Base{
 
-.body{
-    background: #ffffff;
-    color: #060303;
-    
+    color: #230e0e;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 8px 10px rgba(48, 6, 6, 0.1);
+    background-color: rgb(228, 160, 78);
 }
