@@ -3,32 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <audio controls>
-  
-
+    <title>VS Code Shortcuts</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="Assets/favicon.ico">
 </head>
 <body>
+    <nav class="nav" aria-label="Main navigation">
+        <a href="index1.html">Home</a>
+        <a href="learning.html">Learning Notes</a>
+        <a href="Shortcuts.html" class="active" aria-current="page">VS Code Shortcuts</a>
+    </nav>
 
+    <main class="container">
+        <header class="page-header">
+            <h1>VS Code Shortcuts</h1>
+            <p>Frequently used keyboard shortcuts.</p>
+        </header>
 
-    <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg">
-  <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
-  Your browser does not support the audio element.
-</audio>
+        <section class="card">
+            <div class="shortcut-list">
+                <div><kbd>Ctrl + J</kbd><span>Open or close the terminal</span></div>
+                <div><kbd>Ctrl + Shift + P</kbd><span>Open the Command Palette</span></div>
+                <div><kbd>Shift + Alt + Arrow Up/Down</kbd><span>Duplicate the line</span></div>
+                <div><kbd>Ctrl + Shift + Arrow Up/Down</kbd><span>Move the line</span></div>
+                <div><kbd>Ctrl + B</kbd><span>Toggle the sidebar</span></div>
+                <div><kbd>Ctrl + Shift + E</kbd><span>Open the Explorer</span></div>
+                <div><kbd>Ctrl + Alt + B</kbd><span>Build the project</span></div>
+                <div><kbd>Ctrl + Shift + F</kbd><span>Search in all files</span></div>
+            </div>
+        </section>
 
-   <a href="learning.html"> <button>learning</button> </a>
-
-    <P>Here are some short cuts Ctrl+J is for terminal in vscode <br>
-    Ctrl+Shift+P is for command palette in vscode <br>
-    Shift+alt+Arrow up down is for duplicating the line in vscode <br>
-    Ctrl+Shift+Arrow up down is for moving the line in vscode <br>
-    Ctrl+B is for toggling the sidebar in vscode <br>
-    Ctrl+Shift+E is for opening the explorer in vscode <br>
-    Ctrl+Alt+B is for building the project in vscode <br>
-    Ctrl+Shift+F is for searching in vscode <br>
-    </P>
-
-    <img src="/Assets/cat.jpg" alt="Trying" style="width: 100px; ;" height="100px"> 
-    
+        <section class="card media-card">
+            <h2>Audio Example</h2>
+            <audio controls>
+                <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg">
+                <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+    </main>
 </body>
 </html>

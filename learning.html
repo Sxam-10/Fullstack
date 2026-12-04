@@ -3,126 +3,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Learning FullStack</title>
-     <link rel="stylesheet" href="style.css">
-     <link rel="icon" type="image/x-icon" href="/Assets/favicon.ico">
-   <!-- <style>
-        body {
-            background-color: rgb(255, 255, 255);
-            color: rgb(15, 14, 14);
-        }
-    </style>  -->
+    <title>HTML Learning Notes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="Assets/favicon.ico">
 </head>
-
-<video width="320" height="240" controls>
-  <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
-  <source src="https://www.w3schools.com/html/movie.ogg" type="video/ogg">
-  Your browser does not support the video tag.
-</video>
-
 <body>
-    <h1 style="color: #060303; text-align: center;">Am learning here</h1>
-    <p>This is a simple &nbsp; paragraph about what I'm learning.</p>
-     //&nbsp; is used to create a space between words in HTML.
-    <a href="index1.html">Go back to Home</a>
-    <button onclick="alert('Keep learning!')">Click me</button>
-    <img src="https://via.placeholder.com/150" width="250" height="250" alt="Just testing" />
-    <img src="" alt="Image not found" /> // Here alt will be shown as there is no content to show in src.
+    <nav class="nav" aria-label="Main navigation">
+        <a href="index1.html">Home</a>
+        <a href="learning.html" class="active" aria-current="page">Learning Notes</a>
+        <a href="Shortcuts.html">VS Code Shortcuts</a>
+    </nav>
 
-//....................................................................................................................................................................
-<div class="Base">
-    <h1>HTML Paragraphs</h1>
-    <p>A paragraph is a block of text that is separated from other blocks of text by a blank line or indentation. In HTML, paragraphs are defined using the <p> tag.</p>
-    <p>Paragraphs are used to organize content and make it easier to read. They can contain text, images, links, and other elements.</p>
-    <p>In HTML, paragraphs are automatically formatted with some space above and below them. This helps to visually separate them from other content on the page.</p>
-    <p>Paragraphs can also be styled using CSS to change their appearance, such as font size, color, and spacing.</p>
-    <p>Overall, paragraphs are an important part of web content and help to make it more readable and organized.</p>
-</div>
-<p>A paragraph always starts in a new line.</p>
-<p>See it started in a new line.</p>
-<hr>
-<P>In this code we are
-    writing in many line but HTML will
-    ignore the line break and will display it normally
-</P>
-<hr>
-<p>This  has many    big spaces but      it 
-    will ignore    <br>the spaces and    display it normaly
-</p>
+    <main class="container">
+        <header class="page-header">
+            <h1>HTML Learning Notes</h1>
+            <p>Examples and notes for the basic HTML elements I am learning.</p>
+        </header>
 
-<mark>  Marked text </mark> <br>
+        <section class="card">
+            <h2>Paragraphs</h2>
+            <p>A paragraph is a block of text separated from other content.</p>
+            <p>A paragraph always starts on a new line.</p>
+            <p>HTML ignores extra spaces and line breaks inside source code.
+               <br>Use the <code>&lt;br&gt;</code> element to create a line break.</p>
+            <hr>
+        </section>
 
+        <section class="card">
+            <h2>Text Formatting</h2>
+            <div class="example-grid">
+                <mark>Marked text</mark>
+                <b>Bold text</b>
+                <strong>Important text</strong>
+                <i>Italic text</i>
+                <em>Emphasized text</em>
+                <small>Smaller text</small>
+                <del>Deleted text</del>
+                <ins>Inserted text</ins>
+                <span>Subscript: H<sub>2</sub>O</span>
+                <span>Superscript: x<sup>2</sup></span>
+            </div>
+        </section>
 
-<b>  Bold text </b> <br>
-<strong>  Important text </strong> <br>
-<i>  Italic text </i> <br>
-<em>  Emphasized text </em> <br>
-<small>  Smaller text </small> <br>
-<del>  Deleted text </del> <br>
-<ins>  Inserted text </ins> <br>
-<sub>  Subscript text </sub> <br>
-<sup>  Superscript text </sup> <br>
+        <section class="card">
+            <h2>Git Commands</h2>
+            <pre><code>git init
+git status
+git add .
+git commit -m "first commit"
+git remote add origin (repository-url)
+git push -u origin master
+git checkout -b branch-name
+git switch branch-name
+git branch -d branch-name
+git pull origin branch-name</code></pre>
+        </section>
 
-<P>
-    git init <br>
-     git status <br>
-      git commit -m "first commit" <br>
-       git remote add origin (url of your repo) <br>
-        git add .<br>
-         git commit -m "first commit" <br> 
-         git push -u origin master <br>
-         git checkout -b ...(name of branch you wanted to save)" <br>
-         git switch ...(name of branch you wanted to switch with) <br>
-         git branch -d ...(name of branch you wanted to delete) <br>
-         git pull origin ...(name of branch you wanted to pull) <br>
-     <!-- git init is used to initialize a new git repository in your project folder. <br>
-     git status is used to check the status of your repository, including which files have been modified, added,
-     or deleted. <br>
-     git commit -m "first commit" is used to create a new commit with a message describing the changes made to 
-     the repository. <br>
-     git remote add origin (url of your repo) is used to add a remote repository to your local repository, 
-     allowing you to push and pull changes to and from the remote repository. <br>
-     git add . is used to stage all changes made to the repository for the next commit <br>
-     git commit -m "first commit" is used to create a new commit with a message describing the changes made to 
-     the repository. <br>
-     git push -u origin master is used to push the changes made to the local repository to the remote repository
-     on the master branch. <br>
-     git checkout -b ...(name of branch you wanted to save) is used to create a new branch and switch to it, 
-     allowing you to work on a separate version of the code without affecting the main branch. <br>
-     git switch ...(name of branch you wanted to switch with) is used to switch to a different branch in the 
-     repository, allowing you to work on a different version of the code. <br> -->
-</P>
-<p>Here is a quote from WWF's website:</p>
-<blockquote cite="http://www.worldwildlife.org/who/index.html">
-For 50 years, WWF has been protecting the future of nature.
-The world's leading conservation organization,
-WWF works in 100 countries and is supported by
-1.2 million members in the United States and
-close to 5 million globally.
-</blockquote>
- <!-- The cite attribute specifies the source of the quote. and blockquote means a block of text that is quoted from another source --> 
+        <section class="card">
+            <h2>Quotations and Abbreviations</h2>
+            <blockquote cite="https://www.worldwildlife.org/">
+                WWF works to protect the future of nature.
+            </blockquote>
+            <p>WWF's goal is to: <q>Build a future where people live in harmony with nature.</q></p>
+            <p>The <abbr title="World Health Organization">WHO</abbr> was founded in 1948.</p>
+        </section>
 
- <p>WWF's goal is to: <q>Build a future where people live in harmony with nature.</q></p>
-<!-- The q element is used to indicate a short inline quotation. -->
-<p>The <abbr title="World Health Organization">WHO</abbr> was founded in 1948.</p>
-<!-- here <abbr> is used to define an abbreviation  like it shows WHO and after hovering link it will show Title in abbr-->
+        <section class="card">
+            <h2>Colors and Borders</h2>
+            <div class="color-row">
+                <div class="color-sample tomato">Tomato</div>
+                <div class="color-sample orange">Orange</div>
+                <div class="color-sample dodger">Dodger Blue</div>
+                <div class="color-sample violet">Violet</div>
+            </div>
+        </section>
 
-    <h1 style="background-color:Tomato;">Tomato</h1>
-<h1 style="background-color:Orange;">Orange</h1>
-<h1 style="background-color:DodgerBlue;">DodgerBlue</h1>
-
-<h1 style="background-color:DodgerBlue;">Hello World</h1>
-<p style="background-color:Tomato;">Lorem ipsum dolor sit amet, consectetuer adipiscing elit.</p>
-
-<marquee behavior="scroll" direction="left">This is a scrolling text that moves from right to left.</marquee>
-<h1 style="border:2px solid Tomato;">Hello World</h1>
-<h1 style="border:2px solid DodgerBlue;">Hello World</h1>
-<h1 style="border:2px solid Violet;">Hello World</h1>
-<h2>Image as a Link</h2>
-<a href="default.asp">
-  <img src="https://www.w3schools.com/html/smiley.gif" alt="HTML tutorial" style="width:42px;height:42px;">
-</a>
-
-
+        <section class="card">
+            <h2>Media Example</h2>
+            <video controls>
+                <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
+                <source src="https://www.w3schools.com/html/movie.ogg" type="video/ogg">
+                Your browser does not support the video element.
+            </video>
+        </section>
+    </main>
 </body>
 </html>
