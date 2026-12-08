@@ -214,3 +214,24 @@ kbd {
         gap: 6px;
     }
 }
+
+.city{
+    color: #2563eb;
+    background-color: #18202c;
+    margin: auto;
+    padding: 3px;
+}
+
+.country{
+    color: red;
+    background-color: var(--navy);
+    margin: auto;
+    padding: 3px;
+}
+
+.person{
+    color: black;
+    background-color: grey;
+    margin: auto;
+    padding: 3px;
+}
