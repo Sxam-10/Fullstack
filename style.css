@@ -235,3 +235,35 @@ kbd {
     margin: auto;
     padding: 3px;
 }
+/*...............BACK GROUND IMAGE.....................................................................................................*/ 
+
+/*
+.card{
+ background-image: url(/Assets/cat.jpg);
+    width: auto;   
+}
+
+body {
+    background-image: url(/Assets/cat.jpg);
+    width: auto;
+} */
+
+
+/*................BACK GROUND IMAGE......................................................................................................*/
+
+
+
+body {
+  background-image: linear-gradient(to right,white, green,red);
+  padding: 60px;
+  text-align: center;
+  /* color: white; */
+  /* min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column; */
+}
+
+.gradient-hero h1 { font-size: 2.5em; margin-bottom: 10px; }
+.gradient-hero p  { font-size: 1.2em; opacity: 0.8; }
