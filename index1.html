@@ -21,6 +21,7 @@
 <p>A small organized collection of my HTML, Git, and VS Code notes.</p>
 </header>
 
+<!-- ADDED: A clear starting point for the learning pages. -->
 <section class="page-links" aria-label="Learning pages">
 <a class="link-card" href="learning.html">
     <h2>HTML Learning Notes</h2>
@@ -49,15 +50,22 @@
     </audio>
 </div>
 </section>
-</main>
 
+<!-- ADDED: Small checklist controls make the study list interactive. -->
 <section class="card">
-<script src="javascript1.js">
-
-</script>
+<h2>My Study Checklist</h2>
+<ul class="checklist" id="study-checklist">
+<li><label><input type="checkbox"> Learn HTML basics</label></li>
+<li><label><input type="checkbox"> Master CSS styling</label></li>
+<li><label><input type="checkbox"> Build real projects</label></li>
+<li><label><input type="checkbox"> Practice every day</label></li>
+</ul>
+<p class="completion-status" id="checklist-status" aria-live="polite">0 of 4 complete</p>
 </section>
 
-<section class="card" style="display: flexbox;">
+<section class="card list-grid">
+<div>
+<h2>Unordered List</h2>
 <ul>
 <li>Feast</li>
 <li>Lingering</li>
@@ -66,7 +74,9 @@
 <li>Yeta Uta</li>
 <li>Tick</li>
 </ul>
-
+</div>
+<div>
+<h2>Ordered List</h2>
 <ol>
 <li>Feast</li>
 <li>Lingering</li>
@@ -75,19 +85,10 @@
 <li>Yeta Uta</li>
 <li>Tick</li>
 </ol>
-
-
+</div>
 </section>
 
 <section class="card">
-<h3>Checklist Style</h3>
-<ul class="checklist">
-<li>Learn HTML basics</li>
-<li>Master CSS styling</li>
-<li>Build real projects</li>
-<li>Practice every day</li>
-</ul>
-
 <h3>Numbered Custom Style</h3>
 <ol class="numbered-list">
 <li>Plan your design</li>
@@ -96,5 +97,9 @@
 <li>Test in browser</li>
 </ol>
 </section>
+
+<!-- ADDED: Consistent footer and year are filled by the shared script. -->
+<footer class="site-footer">Learning notes <span data-current-year></span></footer>
+</main>
 </body>
 </html>

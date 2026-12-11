@@ -138,6 +138,61 @@
 // const x = 10;
 // // Here x is 10
 
+// ADDED: Filter the shortcut reference as the user types.
+const shortcutFilter = document.querySelector("#shortcut-filter");
+const shortcutRows = Array.from(document.querySelectorAll("#shortcut-list > div"));
+const shortcutCount = document.querySelector("#shortcut-count");
+
+if (shortcutFilter && shortcutCount) {
+    const updateShortcutResults = () => {
+        const query = shortcutFilter.value.trim().toLocaleLowerCase();
+        let visibleCount = 0;
+
+        shortcutRows.forEach((row) => {
+            const matches = row.textContent.toLocaleLowerCase().includes(query);
+            row.hidden = !matches;
+            if (matches) visibleCount += 1;
+        });
+
+        shortcutCount.textContent = `${visibleCount} shortcut${visibleCount === 1 ? "" : "s"} found`;
+    };
+
+    shortcutFilter.addEventListener("input", updateShortcutResults);
+    updateShortcutResults();
+}
+
+// ADDED: Update the study checklist completion count.
+const studyChecklist = document.querySelector("#study-checklist");
+const checklistStatus = document.querySelector("#checklist-status");
+
+if (studyChecklist && checklistStatus) {
+    const updateChecklistStatus = () => {
+        const checkboxes = Array.from(studyChecklist.querySelectorAll('input[type="checkbox"]'));
+        const completedCount = checkboxes.filter((checkbox) => checkbox.checked).length;
+        checklistStatus.textContent = `${completedCount} of ${checkboxes.length} complete`;
+    };
+
+    studyChecklist.addEventListener("change", updateChecklistStatus);
+    updateChecklistStatus();
+}
+
+// ADDED: Give the practice form a useful client-side success message.
+const practiceForm = document.querySelector("#practice-form");
+const formStatus = document.querySelector("#form-status");
+
+if (practiceForm && formStatus) {
+    practiceForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const firstName = new FormData(practiceForm).get("fname");
+        formStatus.textContent = `Thanks, ${firstName}! Your example form is valid.`;
+    });
+}
+
+// ADDED: Keep the footer year current on every page using this script.
+document.querySelectorAll("[data-current-year]").forEach((yearElement) => {
+    yearElement.textContent = new Date().getFullYear();
+});
+
 // {
 // const x = 2;
 // // Here x is 2

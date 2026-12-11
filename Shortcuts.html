@@ -6,6 +6,7 @@
     <title>VS Code Shortcuts</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/x-icon" href="Assets/favicon.ico">
+    <script src="javascript1.js" defer></script>
 </head>
 <body>
     <nav class="nav" aria-label="Main navigation">
@@ -21,15 +22,25 @@
         </header>
 
         <section class="card">
-            <div class="shortcut-list">
+            <!-- ADDED: Filter shortcuts by key or action. -->
+            <div class="form-field shortcut-search">
+                <label for="shortcut-filter">Find a shortcut</label>
+                <input type="search" id="shortcut-filter" placeholder="Try “terminal” or “Ctrl + P”">
+                <p id="shortcut-count" aria-live="polite"></p>
+            </div>
+            <!-- ADDED: Filterable list with corrected and additional common keybindings. -->
+            <div class="shortcut-list" id="shortcut-list">
                 <div><kbd>Ctrl + J</kbd><span>Open or close the terminal</span></div>
                 <div><kbd>Ctrl + Shift + P</kbd><span>Open the Command Palette</span></div>
-                <div><kbd>Shift + Alt + Arrow Up/Down</kbd><span>Duplicate the line</span></div>
-                <div><kbd>Ctrl + Shift + Arrow Up/Down</kbd><span>Move the line</span></div>
+                <div><kbd>Shift + Alt + Arrow Up/Down</kbd><span>Copy the line up or down</span></div>
+                <div><kbd>Alt + Arrow Up/Down</kbd><span>Move the line up or down</span></div>
                 <div><kbd>Ctrl + B</kbd><span>Toggle the sidebar</span></div>
                 <div><kbd>Ctrl + Shift + E</kbd><span>Open the Explorer</span></div>
-                <div><kbd>Ctrl + Alt + B</kbd><span>Build the project</span></div>
+                <div><kbd>Ctrl + Alt + B</kbd><span>Build the project (if configured)</span></div>
                 <div><kbd>Ctrl + Shift + F</kbd><span>Search in all files</span></div>
+                <div><kbd>Ctrl + P</kbd><span>Quickly open a file</span></div>
+                <div><kbd>Ctrl + /</kbd><span>Toggle line comment</span></div>
+                <div><kbd>Ctrl + `</kbd><span>Open or close the integrated terminal</span></div>
             </div>
         </section>
 
@@ -41,6 +52,8 @@
                 Your browser does not support the audio element.
             </audio>
         </section>
+        <!-- ADDED: Consistent footer and year are filled by the shared script. -->
+        <footer class="site-footer">Learning notes <span data-current-year></span></footer>
     </main>
 </body>
 </html>
