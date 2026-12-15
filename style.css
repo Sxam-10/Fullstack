@@ -691,4 +691,14 @@ iframe {
     }
 }
 
+.cardresponsive {
+    justify-content: center;
+    text-align: center;
+  width: 800px;
+    display: grid;
+    border: black 2px;
+    border-radius: 18px;
+    box-shadow: 0px 2px 3px 0px blue;
+}
+
 
