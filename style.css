@@ -727,3 +727,32 @@ iframe {
     align-items: center;
 }
 
+.box1 { position: relative; height: 200px; }
+
+.box {
+  position: absolute;
+  width: 160px; height: 100px;
+  border-radius: 10px;
+  color: white; font-weight: bold;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px;
+}
+
+.box2 {
+  background: rgba(52,152,219,0.85);
+  top: 0; left: 0;
+  z-index: 1;
+}
+.box3 {
+  background: rgba(231,76,60,0.85);
+  top: 30px; left: 50px;
+  z-index: 3; /* On top! */
+}
+.box4 {
+  background: rgba(46,204,113,0.85);
+  top: 60px; left: 100px;
+  z-index: 2;
+}
+
+
+
