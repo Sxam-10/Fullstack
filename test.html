@@ -3,11 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Link Test Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="Assets/favicon.ico">
+    <script src="javascript1.js" defer></script>
 </head>
-<body>
-<button>
-    <a href="learning.html" target="_self">Learning</a>
-</button>
+<body id="top">
+<nav class="nav" aria-label="Main navigation">
+    <a href="index1.html" target="_self">Home</a>
+    <a href="learning.html" target="_blank" rel="noopener">Learning Notes</a>
+    <a href="Shortcuts.html" target="_blank" rel="noopener">VS Code Shortcuts</a>
+    <a href="test.html" target="_self" class="active" aria-current="page">Test Page</a>
+</nav>
+<main class="container">
+    <section class="card">
+        <h1>Link Target Examples</h1>
+        <p><a href="learning.html" target="_self">Open Learning Notes in the same tab</a></p>
+        <p><a href="Shortcuts.html" target="_blank" rel="noopener">Open VS Code Shortcuts in a new tab</a></p>
+        <p><a href="#top" target="_top">Jump to the top of the page</a></p>
+    </section>
+</main>
 </body>
 </html>
