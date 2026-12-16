@@ -815,6 +815,30 @@ iframe {
   box-shadow: none;
 }
 
+/* Button hover effect */
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.25s;
+  text-decoration: none;
+  margin: 8px;
+}
+.btn:hover {
+  background: #2980b9;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(52,152,219,0.4);
+}
+.btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
 /* Input focus */
 input {
   display: block;
@@ -832,4 +856,3 @@ input:focus {
   box-shadow: 0 0 0 3px rgba(52,152,219,0.2);
 }
 input:focus::placeholder { opacity: 0; }
-
