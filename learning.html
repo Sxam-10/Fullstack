@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/x-icon" href="Assets/favicon.ico">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-<script src="javascript1.js" defer></script>
+<script src="jslearn.js" defer></script>
 </head>
 <body>
 <nav class="nav" aria-label="Main navigation">
@@ -274,6 +274,31 @@ A midfielder checks his shoulder once, twice, finding a pocket of space that did
 <br><br>
 <input type="text" placeholder="Click to focus — border turns blue">
 <input type="email" placeholder="Email input with focus effect">
+</section>
+
+<section class="card">
+  <h2>Java Script</h2>
+  <button onclick="document.getElementById('demo').innerHTML = 'Hello, World!'">
+  Click Me!
+</button>
+
+<p id="demo">I will change when you click the button above.</p>
+
+<p id="demo1" style="font-size: 16px; color: aqua;">This Is The Paragraph and below are button to change them</p>
+
+<button onclick="document.getElementById('demo1').style.fontSize='36px'; 
+document.getElementById('demo1').style.color='blueviolet';" style="font-size: 36px;">
+Big and Purple
+</button>
+<button onclick="document.getElementById('demo1').style.fontSize='16px'; 
+document.getElementById('demo1').style.color='aqua';" style="font-size: 16px; color: aqua;">
+Reset to small and Blue
+</button>
+
+<h2>window.alert()</h2>
+<p>Click the button to see an alert box.</p>
+<button onclick="window.alert('Hello! I am an alert.')">Show Alert</button>
+
 </section>
 
 
