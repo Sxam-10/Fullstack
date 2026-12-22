@@ -27,3 +27,71 @@ const min = now.getMinutes();
 const sec = now.getSeconds();
 
 console.log(`${hour}:${min}:${sec}`);
+
+function checkTime() {
+    let now = new Date();
+    let hour = now.getHours();
+
+    // The function is called by the button in learning.html.
+    let greeting;
+    if (hour < 5 || hour >= 21) {
+        greeting = "Good Night";
+    } else if (hour < 12) {
+        greeting = "Good Morning";
+    } else if (hour < 17) {
+        greeting = "Good Afternoon";
+    } else if (hour < 21) {
+        greeting = "Good Evening";
+    }
+
+    // Convert 24-hour time to 12-hour time and add AM or PM.
+    let displayHour = hour % 12 || 12;
+    let period = hour < 12 ? "AM" : "PM";
+    let minutes = String(now.getMinutes()).padStart(2, "0");
+    let timeText = `${displayHour}:${minutes} ${period}`;
+
+    // Find the element with id="time" and display the time and greeting.
+    document.getElementById("time").innerHTML =
+        `It's ${timeText} — ${greeting}!`;
+}
+
+// This function runs when the weekday button is clicked.
+function checkDay() {
+    // getDay() returns 0 for Sunday through 6 for Saturday.
+    const day = new Date().getDay();
+    let dayName;
+
+    switch (day) {
+  case 0: dayName = "Sunday";    break;
+  case 1: dayName = "Monday";    break;
+  case 2: dayName = "Tuesday";   break;
+  case 3: dayName = "Wednesday"; break;
+  case 4: dayName = "Thursday";  break;
+  case 5: dayName = "Friday";    break;
+  case 6: dayName = "Saturday";  break;
+  default: dayName = "Unknown";
+}
+
+    // Find the HTML element with id="weekDays" and display the weekday.
+    document.getElementById("weekDays").textContent = "Today is " + dayName;
+}
+
+
+for ( let i=1; i<=5; i++ ) {
+    console.log("This is loop number " + i);
+}
+
+const fruits = ["Apple", "Banana", "Cherry", "Date", "Elderberry"];
+
+for (let i = 0; i < fruits.length; i++) {
+    console.log("Fruit " + (i + 1) + ": " + fruits[i]);
+}
+
+for (let i=1; i<=10; i++) {
+    console.log( "3 * " + i + " = " + 3*i )
+}
+
+
+
+
+

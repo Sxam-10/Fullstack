@@ -7,6 +7,7 @@
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/x-icon" href="Assets/favicon.ico">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!-- This connects learning.html to jslearn.js. defer waits until the HTML is ready. -->
 <script src="jslearn.js" defer></script>
 </head>
 <body>
@@ -313,6 +314,23 @@ Reset to small and Blue
   let Country = 'Nepal', City = 'Butwal';
   document.getElementById('demo2').innerHTML = firstName + ' ' + lastName +' Whose age is ' + Age + ' ' +'lives in'+ City + ' ' + Country ;
 </script>
+
+
+<section class="card">
+<div>
+  <h2>Check time </h2>
+  <!-- onclick runs checkTime() from jslearn.js when this button is clicked. -->
+  <button onclick="checkTime()">Time</button>
+</div>
+  <!-- checkTime() uses this id to find the element where the time is displayed. -->
+  <p id="time"></p>
+
+  <!-- onclick runs checkDay() from jslearn.js when this button is clicked. -->
+  <button onclick="checkDay()">Check Day</button>
+  <!-- checkDay() uses this id to find where the weekday is displayed. -->
+  <p id="weekDays"></p>
+
+</section>
 
 
 
