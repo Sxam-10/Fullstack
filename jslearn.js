@@ -91,7 +91,20 @@ for (let i=1; i<=10; i++) {
     console.log( "3 * " + i + " = " + 3*i )
 }
 
+let item12 = "Apple , Banana, Kiwi"
+let cut = item12.slice(16, 20);
 
+console.log("Slice 15,20 is " + cut) 
+
+let text = "This is me Saksham Regmi. I am from Nepal"
+
+console.log(text)
+let newText = text
+    .replaceAll("This is me", "I am")
+    .replaceAll("Saksham", "Sxam")
+    .replaceAll("Nepal", "Butwal");
+
+console.log(newText);
 
 
 
