@@ -106,5 +106,28 @@ let newText = text
 
 console.log(newText);
 
+let x = `This is multiline
+        Text using back tick 
+        not any html tag or anything
+        it doesn't affect if the sentence are in different line
+        We can use "Double quote" here too`
+document.getElementById("BackTick").innerHTML = x
+
+document.getElementById("BackTick1").innerHTML = "<pre>" + x + "</pre>";
+
+let Nam = "Saksham";
+let Surname = "Regmi";
+let age1 = 20;
+
+document.getElementById("Interpolation_Template_literals").textContent = `My name is ${Nam} ${Surname}. My age is ${age1}. `;
+
+let x1 = 123e5;    // 12300000
+let y1 = 123e-5;   // 0.00123
+
+console.log(x1, y1)
+
+let y = 0.2 + 0.1;
+console.log(y, `It is never accurate "0.2" + "0.1" is "0.3" but at end it does little error`)
+
 
 
