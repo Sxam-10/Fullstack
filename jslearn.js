@@ -130,4 +130,23 @@ let y = 0.2 + 0.1;
 console.log(y, `It is never accurate "0.2" + "0.1" is "0.3" but at end it does little error`)
 
 
+let text4 = "  HELLO WORLD ";
+document.getElementById("demo").innerHTML =
+  "charAt(0): " + text.charAt(0) + "<br>" +
+  "charCodeAt(0): " + text.charCodeAt(0) + "<br>" +
+  "text[0]: " + text[0];
+
+let first = "Hello";
+let second = " world";
+
+console.log(first.concat(second)); // "Hello world"
+
+console.log(text4.trim())
+
+
+
+
+
+
+
 
